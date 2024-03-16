@@ -1,14 +1,14 @@
-Descripción
+## Descripción
 
 Verificar la capacidad del sistema de resistir la suplantación y la alteración de información por medio del uso de autorización por token
 
-Pruebas
+## Pruebas
 
 1. Acceso correcto (token válido): [debug_caso1.log](https://github.com/madiazf1/MISW4202-202411-Exp02-Gr02/blob/main/logs/debug_caso1.log)
 2. Acceso falsificado (token inválido): [debug_caso2.log](https://github.com/madiazf1/MISW4202-202411-Exp02-Gr02/blob/main/logs/debug_caso2.log)
 3. Acceso no autorizado (token válido, usuario no autorizado para acceder): [debug_caso3.log](https://github.com/madiazf1/MISW4202-202411-Exp02-Gr02/blob/main/logs/debug_caso3.log)
 
-Ejecución de pruebas, análisis y conclusión
+## Ejecución de pruebas, análisis y conclusión
 
 Enlace a video:
 
