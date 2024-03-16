@@ -13,3 +13,7 @@ Verificar la capacidad del sistema de resistir la suplantación y la alteración
 Enlace a video:
 
 [Experimento02 - Seguridad - Autorización por Token](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_diazf1_uniandes_edu_co/EaNL_3wqopVPsjytO8_GPvUBEdasSqnf2rYVRU271-0k-A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MxrHjI)
+
+Para descargar video:
+
+[Experimento02 - Seguridad - Autorización por Token (zip)](https://uniandes-my.sharepoint.com/:u:/g/personal/ma_diazf1_uniandes_edu_co/EZzEWPQiTRlJuuOQUomYpWMBSxc6pyphHT5R7d63ZSeYJA?e=mCeUk5)
